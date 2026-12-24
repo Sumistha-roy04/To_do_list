@@ -10,6 +10,7 @@
 
 ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=000)
 ![TypeScript](https://img.shields.io/badge/TypeScript-6-3178C6?logo=typescript&logoColor=white)
+[![CI](https://github.com/Sumistha-roy04/To_do_list/actions/workflows/ci.yml/badge.svg)](https://github.com/Sumistha-roy04/To_do_list/actions/workflows/ci.yml)
 ![Vite](https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-5-000000?logo=express&logoColor=white)
@@ -124,7 +125,7 @@ Open http://localhost:5173.
 
 ## 🔐 Environment variables
 
-Create a `.env` file in the project root. Everything is optional for local development.
+Copy [`.env.example`](.env.example) to `.env` in the project root. Everything is optional for local development.
 
 | Variable | Description |
 |---|---|
@@ -178,7 +179,7 @@ To_do_list/
 ## ☁️ Deployment
 
 - **API (Render web service):** build with `npm install`, start with `npm start`, and set `MONGO_URI`.
-- **Frontend (Vercel):** build with `npx vite build` and publish `dist`. The production API address is set in [`src/utils/api.ts`](src/utils/api.ts), so change it there if you host your own.
+- **Frontend (Vercel):** build with `npm run build` and publish `dist`. The production API address is set in [`src/utils/api.ts`](src/utils/api.ts), so change it there if you host your own.
 
 ## 🗺️ Roadmap
 
@@ -192,7 +193,7 @@ To_do_list/
 **Planned**
 - 🔲 Token-based sessions and permission checks on every API route (today, the room code is what gives access)
 - 🔲 TURN relay, so calls connect across strict networks
-- 🔲 Automated tests and CI
+- 🔲 Automated tests (CI already runs lint and build)
 
 ## 🤝 Contributing
 
