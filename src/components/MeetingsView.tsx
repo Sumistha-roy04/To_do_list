@@ -218,6 +218,13 @@ export const MeetingsView: React.FC = () => {
     };
   }, [roomCode, localStream]);
 
+  // The video element only appears once the stream exists, so attach the stream after it renders
+  useEffect(() => {
+    if (localStream && isVideoOn && localVideoRef.current && !localVideoRef.current.srcObject) {
+      localVideoRef.current.srcObject = localStream;
+    }
+  }, [localStream, isVideoOn, isInCall]);
+
   // Camera & Audio Control
   const startCamera = async () => {
     try {
