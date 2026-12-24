@@ -10,7 +10,7 @@ interface TaskModalProps {
 }
 
 export const TaskModal: React.FC<TaskModalProps> = ({ isOpen, onClose, taskToEdit }) => {
-  const { employees, addTask, updateTask, viewMode, user } = useKanbanStore();
+  const { employees, addTask, updateTask, user } = useKanbanStore();
   
   const [title, setTitle] = useState('');
   const [assignedTo, setAssignedTo] = useState('');

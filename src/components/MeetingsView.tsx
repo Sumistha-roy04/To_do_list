@@ -320,7 +320,7 @@ export const MeetingsView: React.FC = () => {
   const handleJoinCall = async (meeting: Meeting) => {
     setActiveCallMeeting(meeting);
     setIsInCall(true);
-    const stream = await startCamera();
+    await startCamera();
     
     // Broadcast join signal to others in the room
     if (wsRef.current && wsRef.current.readyState === 1) {
