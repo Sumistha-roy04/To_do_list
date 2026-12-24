@@ -296,7 +296,7 @@ export const ChatView: React.FC = () => {
           <button
             type="submit"
             disabled={!inputText.trim() || !isConnected}
-            className={`p-2.5 rounded-xl bg-indigo-650 hover:bg-indigo-700 text-white shadow-lg shadow-indigo-600/20 transition-all flex items-center justify-center cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed`}
+            className={`p-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white shadow-lg shadow-indigo-600/20 transition-all flex items-center justify-center cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed`}
           >
             <Send className="w-5 h-5" />
           </button>

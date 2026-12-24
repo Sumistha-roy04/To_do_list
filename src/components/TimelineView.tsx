@@ -251,7 +251,7 @@ export const TimelineView: React.FC<TimelineViewProps> = ({ onEditTask, onAddTas
                     className={clsx(
                       "flex flex-col items-center py-2.5 rounded-xl border transition-all text-center select-none",
                       isToday 
-                        ? "bg-indigo-650 border-indigo-650 text-white font-extrabold shadow-md shadow-indigo-650/20" 
+                        ? "bg-indigo-600 border-indigo-650 text-white font-extrabold shadow-md shadow-indigo-650/20" 
                         : "bg-slate-50/50 dark:bg-slate-850/40 border-slate-200/40 dark:border-slate-800/40 text-slate-500 dark:text-slate-400"
                     )}
                   >

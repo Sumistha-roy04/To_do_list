@@ -105,7 +105,7 @@ export const Sidebar: React.FC = () => {
                 logoutUser();
               }
             }}
-            className="w-10 h-10 rounded-xl bg-indigo-650 hover:bg-rose-600 text-white flex items-center justify-center text-xs font-bold transition-all shadow-md shadow-indigo-500/10 cursor-pointer group"
+            className="w-10 h-10 rounded-xl bg-indigo-600 hover:bg-rose-600 text-white flex items-center justify-center text-xs font-bold transition-all shadow-md shadow-indigo-500/10 cursor-pointer group"
             title={`Logged in as ${user.fullName} (${user.orgName}). Click to logout.`}
           >
             <span className="group-hover:hidden">{userInitials}</span>

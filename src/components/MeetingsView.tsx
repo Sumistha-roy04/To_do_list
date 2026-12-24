@@ -494,7 +494,7 @@ export const MeetingsView: React.FC = () => {
                 ) : (
                   <div className="flex flex-col items-center gap-1.5 md:gap-3 text-slate-450 p-2 text-center">
                     <div className="relative">
-                      <div className="w-10 h-10 md:w-16 md:h-16 rounded-full bg-indigo-650/20 flex items-center justify-center text-indigo-400 text-sm md:text-xl font-bold border border-indigo-500/20">
+                      <div className="w-10 h-10 md:w-16 md:h-16 rounded-full bg-indigo-600/20 flex items-center justify-center text-indigo-400 text-sm md:text-xl font-bold border border-indigo-500/20">
                         <User className="w-5 h-5 md:w-8 md:h-8" />
                       </div>
                       <span className="absolute bottom-0 right-0 w-2.5 h-2.5 bg-slate-650 border border-slate-950 rounded-full"></span>
@@ -540,7 +540,7 @@ export const MeetingsView: React.FC = () => {
                 title={isScreenSharing ? 'Stop Share' : 'Share Screen'}
                 className={`hidden md:flex w-12 h-12 rounded-2xl items-center justify-center transition-all cursor-pointer ${
                   isScreenSharing 
-                    ? 'bg-indigo-650 hover:bg-indigo-755 text-white animate-pulse' 
+                    ? 'bg-indigo-600 hover:bg-indigo-700 text-white animate-pulse' 
                     : 'bg-slate-800 hover:bg-slate-700 text-slate-200'
                 }`}
               >
@@ -585,7 +585,7 @@ export const MeetingsView: React.FC = () => {
               </h3>
               <button
                 onClick={() => setShowScheduleForm(!showScheduleForm)}
-                className="w-full sm:w-auto px-3.5 py-2 bg-indigo-650 hover:bg-indigo-700 text-white text-xs font-bold rounded-xl transition-all flex items-center justify-center gap-1.5 cursor-pointer shadow-md shadow-indigo-600/15"
+                className="w-full sm:w-auto px-3.5 py-2 bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold rounded-xl transition-all flex items-center justify-center gap-1.5 cursor-pointer shadow-md shadow-indigo-600/15"
               >
                 <Plus className="w-4 h-4" />
                 Schedule Meeting
@@ -639,7 +639,7 @@ export const MeetingsView: React.FC = () => {
                       {meet.status === 'live' ? (
                         <button
                           onClick={() => handleJoinCall(meet)}
-                          className="w-full sm:w-auto px-4 py-2 bg-emerald-650 hover:bg-emerald-700 text-white text-xs font-bold rounded-xl transition-all cursor-pointer flex items-center justify-center gap-1"
+                          className="w-full sm:w-auto px-4 py-2 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold rounded-xl transition-all cursor-pointer flex items-center justify-center gap-1"
                         >
                           <Play className="w-3.5 h-3.5 fill-current" />
                           Join Call
@@ -652,7 +652,7 @@ export const MeetingsView: React.FC = () => {
                       ) : (
                         <button
                           onClick={() => handleJoinCall(meet)}
-                          className="w-full sm:w-auto px-4 py-2 bg-indigo-650 hover:bg-indigo-700 text-white text-xs font-bold rounded-xl transition-all cursor-pointer flex items-center justify-center gap-1"
+                          className="w-full sm:w-auto px-4 py-2 bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold rounded-xl transition-all cursor-pointer flex items-center justify-center gap-1"
                         >
                           Start Now
                         </button>
@@ -730,7 +730,7 @@ export const MeetingsView: React.FC = () => {
                   </button>
                   <button
                     type="submit"
-                    className="flex-1 py-2 bg-indigo-650 hover:bg-indigo-755 text-white text-xs font-bold rounded-xl transition-all cursor-pointer text-center shadow-md shadow-indigo-600/10"
+                    className="flex-1 py-2 bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold rounded-xl transition-all cursor-pointer text-center shadow-md shadow-indigo-600/10"
                   >
                     Schedule
                   </button>

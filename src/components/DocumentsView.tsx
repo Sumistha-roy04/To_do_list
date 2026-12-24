@@ -422,7 +422,7 @@ export const DocumentsView: React.FC = () => {
                             const audio = new Audio(audioUrl);
                             audio.play();
                           }}
-                          className="px-4 py-1.5 bg-indigo-650 hover:bg-indigo-700 text-white text-xs font-bold rounded-xl flex items-center gap-1 cursor-pointer"
+                          className="px-4 py-1.5 bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold rounded-xl flex items-center gap-1 cursor-pointer"
                         >
                           <Play className="w-3 h-3 fill-current" /> Play Preview
                         </button>
@@ -506,7 +506,7 @@ export const DocumentsView: React.FC = () => {
           <div className="flex gap-4 mt-auto">
             <button
               type="submit"
-              className="flex-1 py-3 bg-indigo-650 hover:bg-indigo-700 text-white font-bold rounded-2xl shadow-lg shadow-indigo-600/10 cursor-pointer text-center text-sm transition-all"
+              className="flex-1 py-3 bg-indigo-600 hover:bg-indigo-700 text-white font-bold rounded-2xl shadow-lg shadow-indigo-600/10 cursor-pointer text-center text-sm transition-all"
             >
               Submit Asset
             </button>
@@ -613,7 +613,7 @@ export const DocumentsView: React.FC = () => {
                         className={`w-9 h-9 rounded-full flex items-center justify-center shadow-md transition-all cursor-pointer ${
                           playingAudioId === doc.docId
                             ? 'bg-rose-600 hover:bg-rose-700 text-white'
-                            : 'bg-indigo-650 hover:bg-indigo-700 text-white'
+                            : 'bg-indigo-600 hover:bg-indigo-700 text-white'
                         }`}
                       >
                         {playingAudioId === doc.docId ? <Pause className="w-4 h-4" /> : <Play className="w-4 h-4 fill-current ml-0.5" />}
